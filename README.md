@@ -24,7 +24,6 @@ Antes de publicar:
 1. **Contenido** (`aula/course.config.js`, ver `aula/GUIA-DE-EDICION.md`):
    - [ ] Cargar `url` / `youtubeId` de cada material (bienvenida, módulos, unidades, Sandbox, Proyecto Nexo, Promptbooks).
    - [ ] Cargar `quizUrl` de los 5 cuestionarios y `final.quizUrl` / `final.certUrl` (Moodle).
-   - [ ] Validar los títulos marcados como `PENDIENTE DE VALIDACIÓN` (M4·U2, M5·U1).
    - [ ] Pasar `preview` a `false`.
 2. **Backend de progreso** (ver sección siguiente).
 3. **Moodle**: registrar la herramienta LTI 1.3 del curso (ver "Datos a pedirle al administrador de Moodle").

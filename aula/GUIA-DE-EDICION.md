@@ -104,6 +104,5 @@ el estudiante marca el cuestionario como realizado para registrar su avance. Se 
 - [ ] Programa del curso, materiales de estudio, complementarios y Promptbooks con `url`.
 - [ ] Sandbox y Proyecto Nexo: consigna y piezas con `url`.
 - [ ] `quizUrl` de los 5 módulos, `final.quizUrl` y `final.certUrl`.
-- [ ] Títulos marcados como `PENDIENTE DE VALIDACIÓN` revisados.
 - [ ] `preview: false`.
 - [ ] Recorrido completo probado (`npm start` + `/dev/launch`).

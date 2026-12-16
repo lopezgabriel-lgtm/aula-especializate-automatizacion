@@ -355,10 +355,8 @@ window.COURSE_CONFIG = {
           }
         },
         {
-          /* PENDIENTE DE VALIDACIÓN: el título no coincide con la descripción
-             (ver M5·U1 y M5·U2). Se usa el título de la planilla hasta confirmarlo. */
           "n": 2,
-          "title": "Generación de resultados y comunicaciones automáticas",
+          "title": "Decisiones y derivación dentro de automatizaciones",
           "description": "Vas a aprender a utilizar la información procesada por la IA para tomar decisiones dentro de un flujo. Vas a trabajar con reglas de negocio, filtros y routers en Make para establecer condiciones, crear recorridos alternativos y derivar automáticamente cada solicitud según sus características.",
           "video": { "youtubeId": "" },
           "resources": [
@@ -412,11 +410,8 @@ window.COURSE_CONFIG = {
       },
       "units": [
         {
-          /* PENDIENTE DE VALIDACIÓN: en el listado del módulo figura como
-             "Generación de respuestas y comunicaciones automáticas", que es lo
-             que describe el texto. Se usa el título del bloque de la unidad. */
           "n": 1,
-          "title": "Prueba, validación y mejora",
+          "title": "Generación de respuestas y comunicaciones automáticas",
           "description": "Vas a aprender a generar respuestas personalizadas mediante IA utilizando la información disponible en cada proceso. Vas a trabajar con instrucciones, adaptación del contenido al contexto e integración con Gmail para automatizar el envío de comunicaciones, identificando qué casos pueden resolverse automáticamente y cuáles requieren intervención humana.",
           "video": { "youtubeId": "" },
           "resources": [
@@ -442,7 +437,7 @@ window.COURSE_CONFIG = {
         },
         {
           "n": 2,
-          "title": "Proyecto final y portfolio",
+          "title": "Proyecto final, validación y portfolio",
           "description": "Vas a aprender a integrar y validar una automatización como un sistema completo. Vas a realizar pruebas con distintos escenarios, comparar resultados esperados y obtenidos, identificar errores y oportunidades de mejora, y documentar el proyecto para comunicar el proceso, la solución y las competencias desarrolladas en un portfolio.",
           "video": { "youtubeId": "" },
           "resources": [
